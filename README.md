@@ -1,6 +1,6 @@
 # ReplyFast Local
 
-AI customer support and content workflow for local service businesses by AI10X Business: WhatsApp replies, booking messages, review reply score, and claim-check.
+Slow WhatsApp replies costing you bookings? This AI customer support and content workflow for local service businesses by AI10X Business helps you reply faster and more consistently: WhatsApp replies, booking messages, review reply score, and claim-check.
 
 ## Who it is for
 Local service businesses (clinics, salons, repair, coaching, and similar) that reply to customers on WhatsApp and handle bookings and reviews.
